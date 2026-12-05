@@ -18,7 +18,29 @@ I build the tools small businesses actually run on: web apps, internal tools and
       <strong><a href="https://github.com/Enzotekrennes/sigil">Sigil</a></strong><br>
       Turns a word into a sigil, traced on a planetary magic square or composed as a bind rune with Austin Osman Spare's method. Every step is explained, exports go up to a real-size stencil for a tattoo artist, and the word never leaves the browser.<br><br>
       React · TypeScript · SVG · PWA<br>
-      <a href="https://enzotekrennes.github.io/sigil/">Try it live</a> · <a href="https://github.com/Enzotekrennes/sigil">Code</a>
+      <a href="https://enzotekrennes.github.io/sigil/">Try it live</a> · <a href="https://enzotekrennes.github.io/sigil/docs/">Documentation</a> · <a href="https://github.com/Enzotekrennes/sigil">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">
+      <a href="https://github.com/Enzotekrennes/voxel-studio"><img alt="A voxel road cross-section built in Voxel Studio, rendered in Blender" src="assets/voxel-studio.png" width="180"></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/Enzotekrennes/voxel-studio">Voxel Studio</a></strong><br>
+      A voxel editor in the browser that remembers the order you built things in. The export keeps the build steps, and a Blender script turns them into a construction animation. It works offline, and nothing you build leaves the browser.<br><br>
+      React · TypeScript · Three.js · Blender (Python) · PWA<br>
+      <a href="https://enzotekrennes.github.io/voxel-studio/">Try it live</a> · <a href="https://enzotekrennes.github.io/voxel-studio/docs/">Documentation</a> · <a href="https://github.com/Enzotekrennes/voxel-studio">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">
+      <a href="https://github.com/Enzotekrennes/sigilfall"><img alt="Sigilfall in a terminal: a sigil being traced on a 3 by 3 grid" src="assets/sigilfall.png" width="180"></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/Enzotekrennes/sigilfall">Sigilfall</a></strong><br>
+      A roguelike for the terminal where spells are cast by tracing sigils on a 3 × 3 grid: the pattern decides the spell, and a sloppy trace fizzles or backfires. Runs are generated from a seed you can share, in English and in French.<br><br>
+      Rust · ratatui<br>
+      <a href="https://github.com/Enzotekrennes/sigilfall/releases/latest">Download</a> · <a href="https://enzotekrennes.github.io/sigilfall/">Documentation</a> · <a href="https://github.com/Enzotekrennes/sigilfall">Code</a>
     </td>
   </tr>
 </table>
