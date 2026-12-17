@@ -43,6 +43,17 @@ I build the tools small businesses actually run on: web apps, internal tools and
       <a href="https://github.com/Enzotekrennes/sigilfall/releases/latest">Download</a> · <a href="https://enzotekrennes.github.io/sigilfall/">Documentation</a> · <a href="https://github.com/Enzotekrennes/sigilfall">Code</a>
     </td>
   </tr>
+  <tr>
+    <td width="200" valign="top">
+      <a href="https://github.com/Enzotekrennes/huis-clos"><img alt="Huis clos: Alice's conversation above the server view, which shows only public keys and encrypted envelopes" src="assets/huis-clos.png" width="180"></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/Enzotekrennes/huis-clos">Huis clos</a></strong><br>
+      An end-to-end encrypted web messenger built to be read and understood: X3DH and the Double Ratchet are shown step by step, next to a live view of what the server stores. An educational project, not audited.<br><br>
+      React · TypeScript · Cloudflare Workers · Durable Objects<br>
+      <a href="https://github.com/Enzotekrennes/huis-clos">Code</a>
+    </td>
+  </tr>
 </table>
 
 ### Stack
