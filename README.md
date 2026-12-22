@@ -12,6 +12,17 @@ I build the tools small businesses actually run on: web apps, internal tools and
 <table>
   <tr>
     <td width="200" valign="top">
+      <a href="https://github.com/Enzotekrennes/automatisations-n8n"><img alt="Part of the unpaid invoice workflow in the n8n editor: a branch that sends reminders and a branch that alerts the team" src="assets/automatisations-n8n.png" width="180"></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/Enzotekrennes/automatisations-n8n">n8n automations for small businesses</a></strong><br>
+      Fifteen ready-to-import workflows for short-term rentals, training organisations and building trades: unpaid invoices, tourist tax, attendance certificates, technician route sheets. Each one is tested on a real n8n instance with fictional data, starts in test mode, and comes with a guide in French.<br><br>
+      n8n · JavaScript · Google Sheets · SMTP · iCal<br>
+      <a href="https://github.com/Enzotekrennes/automatisations-n8n#readme">Documentation</a> · <a href="https://github.com/Enzotekrennes/automatisations-n8n">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" valign="top">
       <a href="https://github.com/Enzotekrennes/sigil"><img alt="A Spare sigil being traced" src="https://raw.githubusercontent.com/Enzotekrennes/sigil/main/.github/readme/trace-spare.svg" width="180"></a>
     </td>
     <td valign="top">
