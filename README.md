@@ -73,7 +73,7 @@ TypeScript · React · Next.js · Node.js · Python · FastAPI · Supabase · Po
 
 ### Elsewhere
 
-[opusadvisor.fr](https://opusadvisor.fr) · [LinkedIn](https://www.linkedin.com/in/enzo-m-craftminds-7524ab205)
+[opusadvisor.fr](https://opusadvisor.fr) · [LinkedIn](https://www.linkedin.com/in/enzo-monnier)
 
 <details>
 <summary>En français</summary>
